@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motor de histórias"
+  short_description: "Crie, revise e prepare histórias para produção"
+  default_prompt: "Use $motor-de-historias para transformar minha ideia em um roteiro com pré-produção completa."
