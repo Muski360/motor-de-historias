@@ -22,7 +22,7 @@ Dê espaço à ação e ao cenário. Escolha o corte pela informação que muda.
 ## 4. Material pronto para a equipe
 
 - **Animação.** Forneça cenário, poses de entrada e saída, dimensões de referência, contatos, gesto decisivo, câmera e área de legenda por plano. Se for usada a Sen Yapardın, repasse as referências e os tempos sem modificar a habilidade.
-- **Locução.** Agrupe por voz e ID. Separe texto pronunciável, direção de interpretação e pausas. Pensamento pode usar o mesmo timbre com interpretação distinta. Para uso posterior no ElevenLabs, mantenha instruções técnicas fora do texto falado. Em obra muda, entregue a sequência sonora.
+- **Locução.** Agrupe por voz e ID. Separe texto pronunciável, direção de interpretação e pausas. Pensamento pode usar o mesmo timbre com interpretação distinta. Para voz ou vídeo, use o [fluxo compartilhado](../../direcao-de-vozes-elevenlabs/references/fluxo.md). Marque NARRADOR para a narração universal. Separe timbre e cadência recorrentes da intenção de cada fala. Para cada virada, registre a intenção inicial, o fato novo e a reação na palavra certa. Consulte [transições de interpretação](../../direcao-de-vozes-elevenlabs/references/interpretacao.md) na etapa de voz. Evite sussurro e voz fraca por padrão. Mantenha instruções técnicas fora do texto falado. Em obra muda, entregue a sequência sonora.
 - **Montagem.** Indique leituras na tela, reações e pontos de sincronização. Atualize os tempos após a gravação real. Marque como estimativa qualquer tempo ainda sem áudio.
 
 ## 5. Duração

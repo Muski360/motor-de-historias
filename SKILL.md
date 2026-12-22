@@ -4,12 +4,16 @@ description: >-
   Cria, desenvolve e revisa histórias e roteiros de qualquer gênero ou duração em português brasileiro.
   Use para ficção, curtas, longas, séries, vídeos com IA, animações, podcasts, dramaturgia, ganchos,
   diálogos, viradas, auditoria de furos de roteiro e pré-produção por cena com orientação visual e sonora.
-  Aceita uma premissa solta, uma obra em andamento ou um roteiro aprovado.
+  Aceita uma premissa solta, uma obra em andamento ou um roteiro aprovado. Em pedidos de ideia até vídeo animado com fala, integra direção de vozes ElevenLabs e animação.
 ---
 
 # Motor de histórias
 
 Entregue em português brasileiro, salvo preferência diferente. Adapte forma, vocabulário, densidade e ritmo ao público e ao meio. Para uma história nova, prepare o pacote completo de [pré-produção](references/pre-producao.md). Se o pedido for específico, como revisar uma cena, escrever prosa ou gerar alternativas de título, entregue só o escopo solicitado. Em modo plano, respeite os limites do planejamento.
+
+## Quando a entrega inclui voz ou vídeo
+
+Se a encomenda termina em texto, entregue o escopo pedido e pare. Se inclui voz ou vídeo narrativo, leia o [fluxo integrado](../direcao-de-vozes-elevenlabs/references/fluxo.md) no início. Reutilize o roteiro aprovado ou crie a história. Registre cenas, falantes, texto e intenção em uma única produção. Ao terminar a revisão, continue no mesmo pedido com [Direção de vozes](../direcao-de-vozes-elevenlabs/SKILL.md) para falas e [Animação](../animacao-25d-3d/SKILL.md) para vídeo animado. Pule etapas já concluídas. Em obra muda vá direto à animação. Respeite modo plano, orçamento e escolhas explícitas.
 
 ## 1. Entenda a encomenda
 
@@ -30,7 +34,7 @@ Organize primeiro os acontecimentos na ordem em que ocorreram e depois na ordem 
 
 Uma peça de segundos pode caber em um só gesto. Em obras extensas, distribua o tempo por atos, sequências e cenas, entrelace tramas e acompanhe consequências tardias. Em séries, separe o que fecha no episódio do que continua. Ajuste o grau de detalhe à encomenda. Se houver limite de espaço, use arquivos e identifique claramente o que está completo e o que ainda é tratamento.
 
-Dê a cada voz intenção, vocabulário e cadência próprios. Leia as falas em voz alta ou estime sua duração. Corte explicações que repetem a imagem sem acrescentar perspectiva. Preserve pausas necessárias para entender uma descoberta.
+Dê a cada voz intenção, vocabulário e cadência próprios. Para áudio, marque a causa da virada e a palavra que a inicia, fora do diálogo. Preserve a projeção vocal no suspense. A Direção de vozes traduz a intenção em tags quando apropriado. Leia as falas em voz alta ou estime sua duração. Corte explicações que repetem a imagem sem acrescentar perspectiva. Preserve pausas necessárias para entender uma descoberta.
 
 ## 4. Revise antes de entregar
 
